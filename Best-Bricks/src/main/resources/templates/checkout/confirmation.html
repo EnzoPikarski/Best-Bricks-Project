@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Confirmação do Pedido')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <div class="card" style="margin-bottom: 24px;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+                <div>
+                    <span class="spec-pill">Pedido registrado</span>
+                    <h1 style="margin:6px 0 4px;" th:text="'Pedido ' + ${order.orderNumber}">Pedido BB-...</h1>
+                    <p style="margin:0; color: var(--bb-gray-500);"
+                       th:text="'Realizado em ' + ${#temporals.format(order.createdAt, 'dd/MM/yyyy HH:mm')}"></p>
+                </div>
+                <div>
+                    <span class="badge badge-featured" style="font-size: 0.9rem; padding: 8px 14px;" th:text="${order.status.label}">Status</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="two-col-layout">
+            <div class="card">
+                <h2 style="margin-top:0;">Itens do Pedido</h2>
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>SKU</th>
+                        <th>Qtd</th>
+                        <th>Preço Pago</th>
+                        <th>Subtotal</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="item : ${order.items}">
+                        <td th:text="${item.productNameSnapshot}"></td>
+                        <td th:text="${item.skuSnapshot}"></td>
+                        <td th:text="${item.quantity}"></td>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(item.unitPriceSnapshot, 1, 'POINT', 2, 'COMMA')}"></td>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(item.lineTotal, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                    </tbody>
+                </table>
+
+                <h3 style="margin-top: 24px;">Endereço de Entrega</h3>
+                <p style="margin:0; color: var(--bb-gray-700);">
+                    <strong th:text="${order.shippingRecipientName}"></strong><br>
+                    <span th:text="${order.formattedShippingAddress}"></span>
+                </p>
+            </div>
+
+            <aside class="card" th:if="${order.payment != null}">
+                <h2 style="margin-top:0;">Pagamento</h2>
+                <p><strong>Forma:</strong> <span th:text="${order.payment.method.label}"></span></p>
+                <p><strong>Status:</strong> <span th:text="${order.payment.status.label}"></span></p>
+                <p><strong>Total:</strong>
+                    <span style="font-size:1.3rem; font-weight:900;"
+                          th:text="'R$ ' + ${#numbers.formatDecimal(order.totalAmount, 1, 'POINT', 2, 'COMMA')}"></span>
+                </p>
+
+                <div th:if="${pixQrDataUri != null}" class="pix-box">
+                    <strong>Pagamento via PIX</strong>
+                    <img class="pix-qr" th:src="${pixQrDataUri}" alt="QR Code PIX" width="220" height="220">
+                    <textarea id="pixCopyPasteCode" class="pix-code-box" rows="3" readonly th:text="${order.payment.pixCopyPasteCode}"></textarea>
+                    <button type="button" id="copyPixBtn" class="btn btn-dark btn-sm btn-block">Copiar Código PIX</button>
+                    <div id="copyPixFeedback" class="alert alert-success" style="display:none; margin-top:10px; padding:8px;"></div>
+
+                    <form th:if="${order.payment.status.name() == 'PENDING'}"
+                          th:action="@{/pedidos/{num}/simular-pix(num=${order.orderNumber})}"
+                          method="post"
+                          style="margin-top: 12px;">
+                        <button type="submit" class="btn btn-primary btn-block">Confirmar Pagamento PIX</button>
+                    </form>
+                </div>
+
+                <div th:if="${order.payment.method.name() == 'CREDIT_CARD'}" style="padding:14px; background: var(--bb-gray-100); border-radius: var(--bb-radius-sm);">
+                    <p style="margin:0 0 6px;"><strong>Titular:</strong> <span th:text="${order.payment.cardHolderName}"></span></p>
+                    <p style="margin:0 0 6px;"><strong>Cartão:</strong> <span th:text="${order.payment.cardBrand} + ' •••• ' + ${order.payment.cardLast4}"></span></p>
+                    <p style="margin:0;"><strong>Parcelamento:</strong> <span th:text="${order.payment.installments} + 'x sem juros'"></span></p>
+                </div>
+
+                <a th:href="@{/conta}" class="btn btn-outline btn-block" style="margin-top:16px;">Ver Todos os Meus Pedidos</a>
+            </aside>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

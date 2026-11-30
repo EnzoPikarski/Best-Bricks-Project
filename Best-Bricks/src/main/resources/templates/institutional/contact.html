@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Fale Conosco')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 720px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Contato Best Bricks</h1>
+            <p style="color: var(--bb-gray-500);">Envie dúvidas sobre conjuntos, pedidos ou atendimento. Todas as mensagens são registradas no sistema.</p>
+
+            <form th:action="@{/contato}" method="post" th:object="${contactForm}">
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Nome</label>
+                        <input type="text" class="form-control" th:field="*{name}" required>
+                        <div class="field-error" th:errors="*{name}"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>E-mail</label>
+                        <input type="email" class="form-control" th:field="*{email}" required>
+                        <div class="field-error" th:errors="*{email}"></div>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Telefone (opcional)</label>
+                        <input type="text" class="form-control" th:field="*{phone}">
+                    </div>
+                    <div class="filter-group">
+                        <label>Assunto</label>
+                        <input type="text" class="form-control" th:field="*{subject}" required>
+                        <div class="field-error" th:errors="*{subject}"></div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Mensagem</label>
+                    <textarea rows="5" class="form-control" th:field="*{message}" required></textarea>
+                    <div class="field-error" th:errors="*{message}"></div>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

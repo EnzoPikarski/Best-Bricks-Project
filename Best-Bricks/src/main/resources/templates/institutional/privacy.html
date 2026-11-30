@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Política de Privacidade')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 880px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Política de Privacidade</h1>
+            <p>
+                A Best Bricks coleta apenas os dados necessários para autenticação, entrega dos pedidos realizados e atendimento ao cliente
+                (nome completo, e-mail, CPF, telefone e endereços cadastrados pelo usuário).
+            </p>
+            <h3>Segurança de credenciais e pagamentos</h3>
+            <ul>
+                <li>Senhas são protegidas por criptografia avançada e jamais armazenadas em texto aberto.</li>
+                <li>No pagamento por cartão de crédito, o número completo e o código de segurança (CVV) nunca são armazenados em banco de dados.</li>
+                <li>Todas as áreas privadas da loja contam com autenticação segura e proteção ativa de sessão.</li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Admin — Detalhe do Pedido')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <div class="section-header">
+            <h1 style="margin:0;" th:text="'Pedido ' + ${order.orderNumber}">Pedido</h1>
+            <a th:href="@{/admin/pedidos}" class="btn btn-outline btn-sm">Voltar</a>
+        </div>
+
+        <div th:replace="~{admin/dashboard :: adminNav('orders')}"></div>
+
+        <div class="two-col-layout">
+            <div class="card">
+                <h3 style="margin-top:0;">Itens</h3>
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>SKU</th>
+                        <th>Qtd</th>
+                        <th>Unitário</th>
+                        <th>Subtotal</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="item : ${order.items}">
+                        <td th:text="${item.productNameSnapshot}"></td>
+                        <td th:text="${item.skuSnapshot}"></td>
+                        <td th:text="${item.quantity}"></td>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(item.unitPriceSnapshot, 1, 'POINT', 2, 'COMMA')}"></td>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(item.lineTotal, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                    </tbody>
+                </table>
+                <p style="margin-top:16px;"><strong>Entrega:</strong> <span th:text="${order.formattedShippingAddress}"></span></p>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-top:0;">Alterar Status</h3>
+                <p><strong>Cliente:</strong> <span th:text="${order.customer.fullName}"></span></p>
+                <p><strong>Total:</strong> <span th:text="'R$ ' + ${#numbers.formatDecimal(order.totalAmount, 1, 'POINT', 2, 'COMMA')}"></span></p>
+                <form th:action="@{/admin/pedidos/{id}/status(id=${order.id})}" method="post">
+                    <div class="filter-group">
+                        <label>Novo Status</label>
+                        <select name="status" class="form-control">
+                            <option th:each="st : ${statuses}"
+                                    th:value="${st}"
+                                    th:text="${st.label}"
+                                    th:selected="${st == order.status}"></option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Atualizar Status</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

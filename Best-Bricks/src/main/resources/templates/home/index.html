@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Início — Loja Especializada em LEGO')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <span class="hero-eyebrow">LOJA ESPECIALIZADA EM CONJUNTOS LEGO</span>
+            <h1>Construa mundos extraordinários com a Best Bricks.</h1>
+            <p>
+                Explore nossa seleção completa de conjuntos LEGO originais nas linhas mais desejadas — de City e Star Wars a Technic,
+                Icons e Botanicals — com curadoria para colecionadores e fãs de todas as idades.
+            </p>
+            <div class="hero-actions">
+                <a th:href="@{/catalogo}" class="btn btn-primary">Explorar Catálogo</a>
+                <a th:href="@{/linhas}" class="btn btn-outline" style="background: transparent; color: #fff; border-color: rgba(255,255,255,0.35);">Ver Todas as Linhas</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <strong th:text="${#lists.size(categories)} + '+'">16+</strong>
+                    <span>Linhas LEGO disponíveis</span>
+                </div>
+                <div class="stat-box">
+                    <strong>Envio Rápido</strong>
+                    <span>Entrega para todo o Brasil</span>
+                </div>
+                <div class="stat-box">
+                    <strong>PIX &amp; Cartão</strong>
+                    <span>Parcelamento em até 12x</span>
+                </div>
+                <div class="stat-box">
+                    <strong>Compra Segura</strong>
+                    <span>Dados protegidos no checkout</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h2>Produtos em Destaque</h2>
+                <p class="section-subtitle">Os conjuntos mais procurados por colecionadores e construtores.</p>
+            </div>
+            <a th:href="@{/catalogo}" class="btn btn-outline btn-sm">Ver todos</a>
+        </div>
+
+        <div class="products-grid-4">
+            <th:block th:each="product : ${featuredProducts}">
+                <div th:replace="~{fragments/layout :: productCard(${product})}"></div>
+            </th:block>
+        </div>
+    </div>
+</section>
+
+<section class="section section-muted">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h2>Explore por Linha LEGO</h2>
+                <p class="section-subtitle">Navegue pelas coleções oficiais disponíveis na Best Bricks.</p>
+            </div>
+            <a th:href="@{/linhas}" class="btn btn-dark btn-sm">Ver vitrine por linha (6 por tema)</a>
+        </div>
+
+        <div class="lines-grid">
+            <a th:each="cat : ${categories}" th:href="@{/linhas/{slug}(slug=${cat.slug})}" class="line-card">
+                <div>
+                    <div class="line-card-title" th:text="${cat.name}">LEGO City</div>
+                    <p class="line-card-desc" th:text="${cat.description}">Descrição da linha</p>
+                </div>
+                <span class="line-card-cta">Explorar conjuntos →</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h2>Novidades</h2>
+                <p class="section-subtitle">Lançamentos recentes selecionados para a sua coleção.</p>
+            </div>
+            <a th:href="@{/catalogo(sort='newest')}" class="btn btn-outline btn-sm">Ver novidades</a>
+        </div>
+
+        <div class="products-grid-4">
+            <th:block th:each="product : ${newReleases}">
+                <div th:replace="~{fragments/layout :: productCard(${product})}"></div>
+            </th:block>
+        </div>
+    </div>
+</section>
+
+<section class="section section-muted">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h2>Melhores Ofertas</h2>
+                <p class="section-subtitle">Conjuntos selecionados com condições especiais para sua coleção.</p>
+            </div>
+            <a th:href="@{/catalogo(sort='price_asc')}" class="btn btn-outline btn-sm">Menor preço</a>
+        </div>
+
+        <div class="products-grid-4">
+            <th:block th:each="product : ${offerProducts}">
+                <div th:replace="~{fragments/layout :: productCard(${product})}"></div>
+            </th:block>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="lines-grid">
+            <div class="card">
+                <h3 style="margin-top:0;">Curadoria Especializada</h3>
+                <p style="margin-bottom:0; color: var(--bb-gray-500);">Catálogo organizado por linhas temáticas, faixa etária e nível de desafio para cada perfil de construtor.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-top:0;">Estoque Atualizado</h3>
+                <p style="margin-bottom:0; color: var(--bb-gray-500);">Disponibilidade verificada em tempo real no carrinho e na finalização do seu pedido.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-top:0;">Pagamento Prático</h3>
+                <p style="margin-bottom:0; color: var(--bb-gray-500);">Finalize sua compra com agilidade via PIX com QR Code ou parcelamento em até 12x no cartão de crédito.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-top:0;">Compra Protegida</h3>
+                <p style="margin-bottom:0; color: var(--bb-gray-500);">Conta segura, proteção de dados pessoais e acompanhamento completo do histórico de pedidos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

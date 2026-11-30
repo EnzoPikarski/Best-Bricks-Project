@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Cadastro de Cliente')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 760px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Criar Conta na Best Bricks</h1>
+            <p style="color: var(--bb-gray-500);">Preencha seus dados pessoais e endereço de entrega.</p>
+
+            <form th:action="@{/cadastro}" method="post" th:object="${registerRequest}">
+                <h3>Dados Pessoais</h3>
+                <div class="filter-group">
+                    <label>Nome completo</label>
+                    <input type="text" class="form-control" th:field="*{fullName}" required>
+                    <div class="field-error" th:errors="*{fullName}"></div>
+                </div>
+
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>E-mail</label>
+                        <input type="email" class="form-control" th:field="*{email}" required>
+                        <div class="field-error" th:errors="*{email}"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>CPF</label>
+                        <input type="text" class="form-control" th:field="*{cpf}" placeholder="000.000.000-00" required>
+                        <div class="field-error" th:errors="*{cpf}"></div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Telefone</label>
+                        <input type="text" class="form-control" th:field="*{phone}" placeholder="(11) 99999-9999" required>
+                        <div class="field-error" th:errors="*{phone}"></div>
+                    </div>
+                    <div></div>
+                </div>
+
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Senha</label>
+                        <input type="password" class="form-control" th:field="*{password}" required>
+                        <div class="field-error" th:errors="*{password}"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>Confirmar senha</label>
+                        <input type="password" class="form-control" th:field="*{confirmPassword}" required>
+                        <div class="field-error" th:errors="*{confirmPassword}"></div>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 24px;">Endereço Principal</h3>
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>CEP</label>
+                        <input type="text" class="form-control" th:field="*{zipCode}" placeholder="00000-000" required>
+                        <div class="field-error" th:errors="*{zipCode}"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>Bairro</label>
+                        <input type="text" class="form-control" th:field="*{neighborhood}" required>
+                        <div class="field-error" th:errors="*{neighborhood}"></div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Logradouro</label>
+                        <input type="text" class="form-control" th:field="*{street}" required>
+                        <div class="field-error" th:errors="*{street}"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>Número</label>
+                        <input type="text" class="form-control" th:field="*{number}" required>
+                        <div class="field-error" th:errors="*{number}"></div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="filter-group">
+                        <label>Complemento</label>
+                        <input type="text" class="form-control" th:field="*{complement}">
+                    </div>
+                    <div class="filter-group">
+                        <label>Cidade / UF</label>
+                        <div style="display:grid; grid-template-columns: 1fr 80px; gap:8px;">
+                            <input type="text" class="form-control" th:field="*{city}" placeholder="Cidade" required>
+                            <input type="text" class="form-control" th:field="*{state}" placeholder="UF" maxlength="2" required>
+                        </div>
+                        <div class="field-error" th:errors="*{city}"></div>
+                        <div class="field-error" th:errors="*{state}"></div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" style="margin-top: 12px;">Cadastrar Conta</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

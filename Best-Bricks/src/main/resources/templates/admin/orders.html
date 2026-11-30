@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Admin — Pedidos')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <h1 style="margin-top:0;">Gestão de Pedidos</h1>
+        <div th:replace="~{admin/dashboard :: adminNav('orders')}"></div>
+
+        <div class="card" style="overflow-x:auto;">
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>Número</th>
+                    <th>Cliente</th>
+                    <th>Data</th>
+                    <th>Pagamento</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                    <th></th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="ord : ${orders}">
+                    <td><strong th:text="${ord.orderNumber}"></strong></td>
+                    <td th:text="${ord.customer.fullName}"></td>
+                    <td th:text="${#temporals.format(ord.createdAt, 'dd/MM/yyyy HH:mm')}"></td>
+                    <td th:text="${ord.payment != null ? ord.payment.method.label : '-'}"></td>
+                    <td th:text="${ord.status.label}"></td>
+                    <td th:text="'R$ ' + ${#numbers.formatDecimal(ord.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                    <td><a th:href="@{/admin/pedidos/{id}(id=${ord.id})}" class="btn btn-dark btn-sm">Gerenciar</a></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

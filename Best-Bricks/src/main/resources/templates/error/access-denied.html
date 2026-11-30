@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Acesso Negado')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<main class="section">
+    <div class="container" style="max-width: 620px;">
+        <div class="card">
+            <span class="badge badge-discount">HTTP 403</span>
+            <h1>Acesso Restrito</h1>
+            <p style="color: var(--bb-gray-700);">Você não possui permissão para acessar esta área administrativa.</p>
+            <a th:href="@{/}" class="btn btn-primary">Voltar para a Loja</a>
+        </div>
+    </div>
+</main>
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

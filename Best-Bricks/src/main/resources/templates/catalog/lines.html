@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Linhas LEGO — 6 Conjuntos por Tema')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h1 style="margin:0;">Linhas LEGO na Best Bricks</h1>
+                <p class="section-subtitle">Vitrine organizada com até 6 conjuntos por linha em 3 colunas no desktop.</p>
+            </div>
+            <a th:href="@{/catalogo}" class="btn btn-outline btn-sm">Ir para busca avançada</a>
+        </div>
+
+        <section th:each="entry : ${productsByCategory}" style="margin-bottom: 52px;">
+            <div class="section-header" style="border-bottom: 2px solid var(--bb-gray-200); padding-bottom: 12px;">
+                <div>
+                    <h2 th:text="${entry.key.name}">LEGO City</h2>
+                    <p class="section-subtitle" th:text="${entry.key.description}">Descrição da linha</p>
+                </div>
+                <a th:href="@{/linhas/{slug}(slug=${entry.key.slug})}" class="btn btn-dark btn-sm">Filtrar linha</a>
+            </div>
+
+            <div class="products-grid-3">
+                <th:block th:each="product : ${entry.value}">
+                    <div th:replace="~{fragments/layout :: productCard(${product})}"></div>
+                </th:block>
+            </div>
+        </section>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

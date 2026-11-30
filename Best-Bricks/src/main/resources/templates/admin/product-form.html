@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Admin — Cadastro de Produto')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 860px;">
+        <div class="section-header">
+            <h1 style="margin:0;" th:text="${productForm.id != null ? 'Editar Produto' : 'Novo Produto'}">Produto</h1>
+            <a th:href="@{/admin/produtos}" class="btn btn-outline btn-sm">Voltar</a>
+        </div>
+
+        <form th:action="@{/admin/produtos/salvar}" method="post" th:object="${productForm}" class="card">
+            <input type="hidden" th:field="*{id}">
+
+            <div class="form-row">
+                <div class="filter-group">
+                    <label>Linha LEGO</label>
+                    <select class="form-control" th:field="*{categoryId}" required>
+                        <option value="">Selecione...</option>
+                        <option th:each="c : ${categories}" th:value="${c.id}" th:text="${c.name}"></option>
+                    </select>
+                    <div class="field-error" th:errors="*{categoryId}"></div>
+                </div>
+                <div class="filter-group">
+                    <label>Código / SKU</label>
+                    <input type="text" class="form-control" th:field="*{sku}" required>
+                    <div class="field-error" th:errors="*{sku}"></div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label>Nome Oficial do Conjunto</label>
+                <input type="text" class="form-control" th:field="*{name}" required>
+                <div class="field-error" th:errors="*{name}"></div>
+            </div>
+
+            <div class="filter-group">
+                <label>Descrição Completa</label>
+                <textarea rows="4" class="form-control" th:field="*{description}" required></textarea>
+                <div class="field-error" th:errors="*{description}"></div>
+            </div>
+
+            <div class="form-row">
+                <div class="filter-group">
+                    <label>Número de Peças</label>
+                    <input type="number" min="1" class="form-control" th:field="*{pieceCount}" required>
+                </div>
+                <div class="filter-group">
+                    <label>Idade Recomendada (ex.: 9+)</label>
+                    <input type="text" class="form-control" th:field="*{recommendedAge}" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="filter-group">
+                    <label>Idade Mínima Numérica (filtro)</label>
+                    <input type="number" min="1" class="form-control" th:field="*{minAge}" required>
+                </div>
+                <div class="filter-group">
+                    <label>Preço Oficial de Referência (R$)</label>
+                    <input type="number" step="0.01" min="1" class="form-control" th:field="*{officialPrice}" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="filter-group">
+                    <label>Quantidade em Estoque</label>
+                    <input type="number" min="0" class="form-control" th:field="*{stockQuantity}" required>
+                </div>
+                <div class="filter-group">
+                    <label>Status de Cadastro</label>
+                    <select class="form-control" th:field="*{dataStatus}">
+                        <option value="VERIFIED">Publicado (Verificado)</option>
+                        <option value="PENDING_VALIDATION">Rascunho (Pendente)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label>URL de Referência</label>
+                <input type="text" class="form-control" th:field="*{sourceReference}" placeholder="https://www.lego.com/pt-br/...">
+            </div>
+
+            <div class="filter-group">
+                <label>URLs das Fotografias (uma por linha para galeria multi-ângulo)</label>
+                <textarea rows="4" class="form-control" th:field="*{imageUrlsText}" placeholder="https://..."></textarea>
+            </div>
+
+            <div style="display:flex; gap:18px; flex-wrap:wrap; margin-bottom:18px;">
+                <label><input type="checkbox" th:field="*{featured}"> Destaque</label>
+                <label><input type="checkbox" th:field="*{newRelease}"> Novidade</label>
+                <label><input type="checkbox" th:field="*{onSale}"> Oferta</label>
+                <label><input type="checkbox" th:field="*{active}"> Produto ativo</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Salvar Produto</button>
+        </form>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

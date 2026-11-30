@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Checkout')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <h1 style="margin-top:0;">Finalizar Compra</h1>
+
+        <div class="two-col-layout">
+            <div style="display:flex; flex-direction:column; gap:24px;">
+                <form th:action="@{/checkout/finalizar}" method="post" th:object="${checkoutForm}" class="card">
+                    <h2 style="margin-top:0;">1. Endereço de Entrega</h2>
+                    <div th:if="${#lists.isEmpty(addresses)}" class="alert alert-warning">
+                        Cadastre um endereço abaixo para continuar com o pedido.
+                    </div>
+
+                    <div th:each="addr : ${addresses}" style="padding: 12px; border: 1px solid var(--bb-gray-200); border-radius: var(--bb-radius-sm); margin-bottom: 10px;">
+                        <label style="display:flex; gap:10px; align-items:flex-start; cursor:pointer;">
+                            <input type="radio" th:field="*{addressId}" th:value="${addr.id}" required>
+                            <div>
+                                <strong th:text="${addr.label} + ' — ' + ${addr.recipientName}">Casa</strong>
+                                <div style="font-size:0.9rem; color: var(--bb-gray-500);" th:text="${addr.formattedSummary}"></div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <h2 style="margin-top: 28px;">2. Forma de Pagamento</h2>
+
+                    <div class="form-row" style="margin-bottom: 16px;">
+                        <label class="card" style="padding:14px; cursor:pointer;">
+                            <input type="radio" th:field="*{paymentMethod}" value="PIX">
+                            <strong>PIX</strong>
+                            <div style="font-size:0.84rem; color: var(--bb-gray-500);">Gera QR Code e código Copia e Cola na confirmação.</div>
+                        </label>
+                        <label class="card" style="padding:14px; cursor:pointer;">
+                            <input type="radio" th:field="*{paymentMethod}" value="CREDIT_CARD">
+                            <strong>Cartão de Crédito</strong>
+                            <div style="font-size:0.84rem; color: var(--bb-gray-500);">Parcelamento em até 12x sem juros.</div>
+                        </label>
+                    </div>
+
+                    <div id="pixNoteSection" class="pix-box" style="margin-bottom: 16px; text-align:left;">
+                        <strong>Pagamento via PIX na Best Bricks:</strong>
+                        <p style="margin:6px 0 0; font-size:0.9rem; color: var(--bb-gray-700);">
+                            Ao confirmar o pedido, serão gerados o QR Code PIX e o código Copia e Cola vinculados ao número do seu pedido.
+                        </p>
+                    </div>
+
+                    <div id="cardFieldsSection" style="display:none; padding:16px; background: var(--bb-gray-100); border-radius: var(--bb-radius-md); margin-bottom:16px;">
+                        <p style="margin-top:0; font-size:0.86rem; color: var(--bb-gray-500);">
+                            Ambiente seguro: apenas a bandeira e os 4 últimos dígitos ficam registrados no histórico do pedido.
+                        </p>
+                        <div class="filter-group">
+                            <label>Nome impresso no cartão</label>
+                            <input type="text" class="form-control" th:field="*{cardHolderName}" placeholder="Nome como está no cartão">
+                        </div>
+                        <div class="filter-group">
+                            <label>Número do cartão</label>
+                            <input type="text" class="form-control" th:field="*{cardNumber}" placeholder="0000 0000 0000 0000">
+                        </div>
+                        <div class="form-row">
+                            <div class="filter-group">
+                                <label>Validade (MM/AA)</label>
+                                <input type="text" class="form-control" th:field="*{cardExpiry}" placeholder="12/29">
+                            </div>
+                            <div class="filter-group">
+                                <label>CVV</label>
+                                <input type="password" class="form-control" th:field="*{cardCvv}" maxlength="4" placeholder="123">
+                            </div>
+                        </div>
+                        <div class="filter-group">
+                            <label>Parcelamento</label>
+                            <select class="form-control" th:field="*{installments}">
+                                <option value="1">1x sem juros (à vista)</option>
+                                <option value="2">2x sem juros</option>
+                                <option value="3">3x sem juros</option>
+                                <option value="6">6x sem juros</option>
+                                <option value="10">10x sem juros</option>
+                                <option value="12">12x sem juros</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block" th:disabled="${#lists.isEmpty(addresses)}">
+                        Confirmar Pedido
+                    </button>
+                </form>
+
+                <form th:action="@{/checkout/endereco}" method="post" th:object="${addressForm}" class="card">
+                    <h3 style="margin-top:0;">Cadastrar Novo Endereço de Entrega</h3>
+                    <div class="form-row">
+                        <div class="filter-group">
+                            <label>Rótulo</label>
+                            <input type="text" class="form-control" th:field="*{label}" placeholder="Casa, Trabalho..." required>
+                        </div>
+                        <div class="filter-group">
+                            <label>Destinatário</label>
+                            <input type="text" class="form-control" th:field="*{recipientName}" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="filter-group">
+                            <label>CEP</label>
+                            <input type="text" class="form-control" th:field="*{zipCode}" placeholder="00000-000" required>
+                        </div>
+                        <div class="filter-group">
+                            <label>Bairro</label>
+                            <input type="text" class="form-control" th:field="*{neighborhood}" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="filter-group">
+                            <label>Logradouro</label>
+                            <input type="text" class="form-control" th:field="*{street}" required>
+                        </div>
+                        <div class="filter-group">
+                            <label>Número</label>
+                            <input type="text" class="form-control" th:field="*{number}" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="filter-group">
+                            <label>Complemento</label>
+                            <input type="text" class="form-control" th:field="*{complement}">
+                        </div>
+                        <div class="filter-group">
+                            <label>Cidade / UF</label>
+                            <div style="display:grid; grid-template-columns: 1fr 80px; gap:8px;">
+                                <input type="text" class="form-control" th:field="*{city}" placeholder="Cidade" required>
+                                <input type="text" class="form-control" th:field="*{state}" placeholder="UF" maxlength="2" required>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-outline">Salvar Endereço</button>
+                </form>
+            </div>
+
+            <aside class="card">
+                <h3 style="margin-top:0;">Itens do Pedido</h3>
+                <div th:each="item : ${cart.items}" style="display:flex; justify-content:space-between; gap:10px; padding:10px 0; border-bottom:1px solid var(--bb-gray-200);">
+                    <div>
+                        <strong th:text="${item.product.name}">Produto</strong>
+                        <div style="font-size:0.84rem; color: var(--bb-gray-500);" th:text="${item.quantity} + 'x R$ ' + ${#numbers.formatDecimal(item.unitPrice, 1, 'POINT', 2, 'COMMA')}"></div>
+                    </div>
+                    <strong th:text="'R$ ' + ${#numbers.formatDecimal(item.lineTotal, 1, 'POINT', 2, 'COMMA')}"></strong>
+                </div>
+
+                <table class="specs-table">
+                    <tr>
+                        <th>Subtotal</th>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(cart.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                    <tr>
+                        <th>Total</th>
+                        <td style="font-size:1.3rem; font-weight:900;"
+                            th:text="'R$ ' + ${#numbers.formatDecimal(cart.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                </table>
+            </aside>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Meu Carrinho')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <h1 style="margin-top:0;">Carrinho de Compras</h1>
+
+        <div th:if="${#lists.isEmpty(cart.items)}" class="card">
+            <h3 style="margin-top:0;">Seu carrinho está vazio</h3>
+            <p style="color: var(--bb-gray-500);">Explore nossas linhas LEGO e encontre os conjuntos ideais para a sua coleção.</p>
+            <a th:href="@{/catalogo}" class="btn btn-primary">Ir para o Catálogo</a>
+        </div>
+
+        <div th:if="${!#lists.isEmpty(cart.items)}" class="two-col-layout">
+            <div class="card" style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Unitário</th>
+                        <th>Quantidade</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="item : ${cart.items}">
+                        <td>
+                            <div style="display:flex; align-items:center; gap:12px;">
+                                <img th:src="${item.product.primaryImageUrl}"
+                                     th:alt="${item.product.name}"
+                                     style="width:64px; height:64px; object-fit:contain; background:#fafafa; border-radius:8px; padding:4px;"
+                                     onerror="this.onerror=null;this.src='/images/placeholder-brick.svg';">
+                                <div>
+                                    <a th:href="@{/produto/{slug}(slug=${item.product.slug})}" style="font-weight:700;" th:text="${item.product.name}">Produto</a>
+                                    <div style="font-size:0.8rem; color: var(--bb-gray-500);"
+                                         th:text="'SKU ' + ${item.product.sku} + ' • Estoque: ' + ${item.product.stockQuantity}"></div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <strong th:text="'R$ ' + ${#numbers.formatDecimal(item.unitPrice, 1, 'POINT', 2, 'COMMA')}"></strong>
+                        </td>
+                        <td>
+                            <form th:action="@{/carrinho/atualizar}" method="post" style="display:flex; gap:6px; align-items:center;">
+                                <input type="hidden" name="productId" th:value="${item.product.id}">
+                                <input type="number" name="quantity" th:value="${item.quantity}" min="1"
+                                       th:max="${item.product.stockQuantity}" class="form-control" style="width:72px;">
+                                <button type="submit" class="btn btn-outline btn-sm">Atualizar</button>
+                            </form>
+                        </td>
+                        <td>
+                            <strong th:text="'R$ ' + ${#numbers.formatDecimal(item.lineTotal, 1, 'POINT', 2, 'COMMA')}"></strong>
+                        </td>
+                        <td>
+                            <form th:action="@{/carrinho/remover}" method="post">
+                                <input type="hidden" name="productId" th:value="${item.product.id}">
+                                <button type="submit" class="btn btn-outline btn-sm" style="color: var(--bb-red);">Remover</button>
+                            </form>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <aside class="card">
+                <h3 style="margin-top:0;">Resumo do Pedido</h3>
+                <table class="specs-table" style="margin-top:0;">
+                    <tr>
+                        <th>Subtotal</th>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(cart.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                    <tr>
+                        <th style="color: var(--bb-black); font-size: 1.05rem;">Total a pagar</th>
+                        <td style="font-size: 1.35rem; font-weight: 900;"
+                            th:text="'R$ ' + ${#numbers.formatDecimal(cart.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                    </tr>
+                </table>
+
+                <a th:href="@{/checkout}" class="btn btn-primary btn-block">Ir para o Checkout</a>
+                <a th:href="@{/catalogo}" class="btn btn-outline btn-block" style="margin-top:10px;">Continuar Comprando</a>
+            </aside>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

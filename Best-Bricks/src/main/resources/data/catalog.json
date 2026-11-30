@@ -1,0 +1,2166 @@
+﻿[
+    {
+        "name":  "LEGO City",
+        "slug":  "lego-city",
+        "description":  "Veículos urbanos, missões espaciais, portos e construções cheias de ação para o dia a dia da cidade.",
+        "displayOrder":  1,
+        "products":  [
+                         {
+                             "sku":  "60404",
+                             "name":  "Caminhão de Hambúrgueres",
+                             "description":  "Lanchonete móvel LEGO City com hambúrguer gigante no teto, área de preparo detalhada, escotilha de atendimento e minifiguras temáticas.",
+                             "pieceCount":  194,
+                             "recommendedAge":  "5+",
+                             "minAge":  5,
+                             "officialPrice":  199.99,
+                             "stockQuantity":  18,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60404-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60404-1/60404_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60404-1/60404_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60404-1/60404_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60404-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "60430",
+                             "name":  "Nave Espacial Interestelar",
+                             "description":  "Nave espacial LEGO City de um lugar com propulsores ativados por bateria fictícia, drone conversível em jetpack e minifigura de astronauta.",
+                             "pieceCount":  240,
+                             "recommendedAge":  "6+",
+                             "minAge":  6,
+                             "officialPrice":  199.99,
+                             "stockQuantity":  22,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60430-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60430-1/60430_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60430-1/60430_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60430-1/60430_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60430-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "60434",
+                             "name":  "Base Espacial e Plataforma de Lançamento de Foguetes",
+                             "description":  "Complexo espacial avançado com guindaste de torre 360 graus, laboratório, foguete, veículo de construção e 6 minifiguras.",
+                             "pieceCount":  1422,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  999.99,
+                             "stockQuantity":  7,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60434-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60434-1/60434_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60434-1/60434_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60434-1/60434_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60434-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "60440",
+                             "name":  "Caminhão de Entrega Amarelo",
+                             "description":  "Grande caminhão articulado LEGO City com reboque, paletes de conjuntos LEGO em miniatura, empilhadeira funcional, barraca e 4 minifiguras.",
+                             "pieceCount":  1061,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  899.99,
+                             "stockQuantity":  9,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60440-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60440-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "60419",
+                             "name":  "Ilha da Prisão da Polícia",
+                             "description":  "Ilha-fortaleza com celas, túnel de fuga secreto, helicóptero policial, lancha, tubarão e minifiguras de policiais e prisioneiros.",
+                             "pieceCount":  980,
+                             "recommendedAge":  "7+",
+                             "minAge":  7,
+                             "officialPrice":  999.99,
+                             "stockQuantity":  11,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60419-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60419-1/60419_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60419-1/60419_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60419-1/60419_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60419-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "60422",
+                             "name":  "Porto à Beira-Mar com Navio de Carga",
+                             "description":  "Porto completo com navio cargueiro, guindaste de contêineres funcional, restaurante de frutos do mar, loja, praia e 8 minifiguras.",
+                             "pieceCount":  1226,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  1099.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/60422-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60422-1/60422_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60422-1/60422_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/60422-1/60422_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/60422-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Technic",
+        "slug":  "lego-technic",
+        "description":  "Engenharia realista com engrenagens, suspensões, transmissões funcionais e réplicas em escala de supercarros.",
+        "displayOrder":  2,
+        "products":  [
+                         {
+                             "sku":  "42169",
+                             "name":  "Carro de Corrida NEOM McLaren Fórmula E",
+                             "description":  "Modelo LEGO Technic com ação de recuo duplo (pull-back), direção funcional e grafismo oficial da equipe NEOM McLaren Formula E.",
+                             "pieceCount":  452,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  499.99,
+                             "stockQuantity":  14,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Varejo oficial Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42169-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42169-1/42169_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42169-1/42169_alt2.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42169-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42171",
+                             "name":  "Mercedes-AMG F1 W14 E Performance",
+                             "description":  "Réplica adulta em escala 1:8 com motor V6 de pistões móveis, direção funcional, suspensão independente e asa traseira estilo DRS.",
+                             "pieceCount":  1642,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2199.99,
+                             "stockQuantity":  6,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42171-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42171-1/42171_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42171-1/42171_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42171-1/42171_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42171-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42172",
+                             "name":  "McLaren P1",
+                             "description":  "Hipercarro Ultimate Series em escala 1:8 com câmbio de 7 marchas com tambor, motor V8 a pistão, portas borboleta e número de série exclusivo.",
+                             "pieceCount":  3893,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  4499.99,
+                             "stockQuantity":  4,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42172-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42172-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42176",
+                             "name":  "Carro de Corrida Porsche GT4 e-Performance",
+                             "description":  "Modelo motorizado de controle remoto integrado ao aplicativo CONTROL+, com faróis funcionais e bateria recarregável via USB.",
+                             "pieceCount":  834,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  1736.99,
+                             "stockQuantity":  5,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42176-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42176-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42177",
+                             "name":  "Mercedes-Benz G 500 Professional Line",
+                             "description":  "Edição comemorativa dos 45 anos do Classe G com motor de 6 cilindros em linha, caixa de câmbio funcional, bloqueios de diferencial e suspensão elevada.",
+                             "pieceCount":  2891,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2499.99,
+                             "stockQuantity":  6,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42177-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42177-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42161",
+                             "name":  "Lamborghini Huracán Tecnica",
+                             "description":  "Superesportivo verde vibrante com motor V10 com pistões móveis, direção funcional e portas que abrem.",
+                             "pieceCount":  806,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  459.99,
+                             "stockQuantity":  16,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42161-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42161-1/42161_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42161-1/42161_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42161-1/42161_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42161-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Star Wars",
+        "slug":  "lego-star-wars",
+        "description":  "Naves icônicas, droides detalhados e dioramas da galáxia muito, muito distante para fãs e colecionadores.",
+        "displayOrder":  3,
+        "products":  [
+                         {
+                             "sku":  "75375",
+                             "name":  "Millennium Falcon",
+                             "description":  "Modelo de exposição da coleção Starship Collection em comemoração aos 25 anos de LEGO Star Wars, com suporte e placa informativa.",
+                             "pieceCount":  921,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  749.99,
+                             "stockQuantity":  12,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75375-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75375-1/75375_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75375-1/75375_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75375-1/75375_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75375-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "75379",
+                             "name":  "R2-D2",
+                             "description":  "Figura construível articulada do droide R2-D2 com cabeça giratória 360 graus, terceira perna retrátil, periscópio e minifigura especial de Darth Malak.",
+                             "pieceCount":  1050,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  854.35,
+                             "stockQuantity":  10,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75379-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75379-1/75379_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75379-1/75379_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75379-1/75379_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75379-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "75382",
+                             "name":  "Interceptador TIE (UCS)",
+                             "description":  "Conjunto Ultimate Collector Series para colecionadores adultos com asas angulares detalhadas, cockpit e minifigura de Piloto TIE.",
+                             "pieceCount":  1931,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1849.99,
+                             "stockQuantity":  4,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75382-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75382-1/75382_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75382-1/75382_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75382-1/75382_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75382-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "75387",
+                             "name":  "Embarcando na Tantive IV",
+                             "description":  "Diorama recriando a cena clássica de abertura de Star Wars: Uma Nova Esperança, com corredor detalhado e 7 minifiguras incluindo Fives.",
+                             "pieceCount":  502,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  529.99,
+                             "stockQuantity":  15,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75387-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75387-1/75387_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75387-1/75387_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/75387-1/75387_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75387-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "75389",
+                             "name":  "A Dark Falcon",
+                             "description":  "Versão sombria da Millennium Falcon inspirada no especial Rebuild the Galaxy, com interior detalhado e 6 minifiguras exclusivas.",
+                             "pieceCount":  1579,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  1799.99,
+                             "stockQuantity":  7,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75389-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75389-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "75394",
+                             "name":  "Destróier Estelar Imperial",
+                             "description":  "Nave capital do Império com alça de transporte oculta, ponte de comando, compartimento interno detalhado e minifigura de Cal Kestis.",
+                             "pieceCount":  1555,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  1699.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/75394-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/75394-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Harry Potter",
+        "slug":  "lego-harry-potter",
+        "description":  "Cenários mágicos de Hogwarts, criaturas fantásticas e veículos emblemáticos do Mundo Bruxo.",
+        "displayOrder":  4,
+        "products":  [
+                         {
+                             "sku":  "76419",
+                             "name":  "Castelo e Terrenos de Hogwarts",
+                             "description":  "Maquete arquitetônica em microescala do Castelo de Hogwarts, Lago Negro, Câmara Secreta, Carruagem de Beauxbatons e Navio de Durmstrang.",
+                             "pieceCount":  2660,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1799.99,
+                             "stockQuantity":  7,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76419-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76419-1/76419_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76419-1/76419_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76419-1/76419_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76419-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76424",
+                             "name":  "Ford Anglia Voador",
+                             "description":  "Carro azul encantado da família Weasley com portas que abrem, teto removível, bagageiro, Harry Potter, Rony Weasley, Edwiges e Perebas.",
+                             "pieceCount":  165,
+                             "recommendedAge":  "7+",
+                             "minAge":  7,
+                             "officialPrice":  149.99,
+                             "stockQuantity":  25,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76424-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76424-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76426",
+                             "name":  "Casa de Barcos do Castelo de Hogwarts",
+                             "description":  "Ancoradouro modular de Hogwarts com dois barcos construíveis, esconderijo para o sapo Trevo e 7 personagens incluindo Professora McGonagall.",
+                             "pieceCount":  350,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  369.99,
+                             "stockQuantity":  14,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76426-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76426-1/76426_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76426-1/76426_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76426-1/76426_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76426-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76428",
+                             "name":  "Cabana do Hagrid: Uma Visita Inesperada",
+                             "description":  "Cabana detalhada do Hagrid com teto removível, poltrona dobrável, ovo de dragão e 5 minifiguras mais Canino e Norberto.",
+                             "pieceCount":  896,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  749.99,
+                             "stockQuantity":  9,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76428-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76428-1/76428_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76428-1/76428_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76428-1/76428_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76428-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76430",
+                             "name":  "Corujal do Castelo de Hogwarts",
+                             "description":  "Torre do Corujal com peitoris detalhados, 5 figuras de corujas incluindo Píchi, estátua de coruja e minifiguras de Harry, Cho Chang e Filch.",
+                             "pieceCount":  364,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  349.99,
+                             "stockQuantity":  13,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76430-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76430-1/76430_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76430-1/76430_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76430-1/76430_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76430-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76435",
+                             "name":  "Castelo de Hogwarts: O Salão Principal",
+                             "description":  "O maior modelo modular já lançado do Grande Salão de Hogwarts, com velas flutuantes, pátio, masmorras e 11 minifiguras.",
+                             "pieceCount":  1732,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  1349.99,
+                             "stockQuantity":  8,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76435-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76435-1/76435_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76435-1/76435_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76435-1/76435_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76435-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Icons",
+        "slug":  "lego-icons",
+        "description":  "Conjuntos desafiadores para adultos inspirados em automobilismo clássico, arquitetura modular e cultura pop.",
+        "displayOrder":  5,
+        "products":  [
+                         {
+                             "sku":  "10330",
+                             "name":  "McLaren MP4/4 e Ayrton Senna",
+                             "description":  "Tributo ao carro campeão de 1988 com direção funcional, suspensão push-rod, pneus slick, pódio e minifigura exclusiva de Ayrton Senna.",
+                             "pieceCount":  693,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  799.99,
+                             "stockQuantity":  14,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10330-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10330-1/10330_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10330-1/10330_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10330-1/10330_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10330-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10316",
+                             "name":  "O Senhor dos Anéis: Valfenda",
+                             "description":  "Obra-prima de 6.167 peças recriando o vale élfico de Rivendell com o Conselho de Elrond, forja, torre e 15 minifiguras.",
+                             "pieceCount":  6167,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  4799.99,
+                             "stockQuantity":  3,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10316-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10316-1/10316_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10316-1/10316_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10316-1/10316_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10316-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10326",
+                             "name":  "Museu de História Natural",
+                             "description":  "Edifício modular de dois andares com esqueleto de braquiossauro articulado, exposições de geologia e astronomia e 7 minifiguras.",
+                             "pieceCount":  4014,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2999.99,
+                             "stockQuantity":  4,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10326-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10326-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10332",
+                             "name":  "Praça da Cidade Medieval",
+                             "description":  "Conjunto nostálgico da vila medieval com antiga estalagem, queijaria, oficina de tapeçaria, torre de vigia e 8 minifiguras.",
+                             "pieceCount":  3304,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2699.99,
+                             "stockQuantity":  5,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10332-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10332-1/10332_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10332-1/10332_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10332-1/10332_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10332-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10337",
+                             "name":  "Lamborghini Countach 5000 Quattrovalvole",
+                             "description":  "Ícone automotivo dos anos 1980 em branco clássico com portas tesoura, motor V12 traseiro detalhado e direção funcional.",
+                             "pieceCount":  1506,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1899.99,
+                             "stockQuantity":  7,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10337-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10337-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10300",
+                             "name":  "Máquina do Tempo de Volta ao Futuro",
+                             "description":  "Conjunto 3 em 1 que permite montar o DeLorean nas versões dos filmes I, II ou III, com portas asa de gaivota e capacitor de fluxo iluminado.",
+                             "pieceCount":  1872,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1799.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10300-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10300-1/10300_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10300-1/10300_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10300-1/10300_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10300-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Botanicals",
+        "slug":  "lego-botanicals",
+        "description":  "Arranjos florais e plantas ornamentais em peças LEGO criadas para decorar qualquer ambiente.",
+        "displayOrder":  6,
+        "products":  [
+                         {
+                             "sku":  "10328",
+                             "name":  "Buquê de Rosas",
+                             "description":  "Arranjo elegante com 12 rosas vermelhas em diferentes estágios de floração acompanhadas de ramos de mosquitinho branco.",
+                             "pieceCount":  822,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  559.99,
+                             "stockQuantity":  20,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10328-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10328-1/10328_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10328-1/10328_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10328-1/10328_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10328-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10311",
+                             "name":  "Orquídea",
+                             "description":  "Modelo inspirado em uma orquídea real com flores brancas e rosadas, caules ajustáveis e vaso azul esculpido.",
+                             "pieceCount":  608,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  599.99,
+                             "stockQuantity":  15,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10311-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10311-1/10311_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10311-1/10311_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10311-1/10311_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10311-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10313",
+                             "name":  "Buquê de Flores Silvestres",
+                             "description":  "Buquê colorido composto por 8 espécies de flores silvestres com hastes ajustáveis, incluindo lavandas, papoilas e gérberas.",
+                             "pieceCount":  939,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  559.99,
+                             "stockQuantity":  16,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10313-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10313-1/10313_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10313-1/10313_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10313-1/10313_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10313-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10368",
+                             "name":  "Crisântemo",
+                             "description":  "Planta ornamental em tom laranja vívido com botões e pétalas articuladas em vaso verde-pastel com faixa dourada.",
+                             "pieceCount":  278,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  279.95,
+                             "stockQuantity":  24,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10368-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10368-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10369",
+                             "name":  "Flor de Ameixeira",
+                             "description":  "Tradicional flor de inverno em tons vibrantes de vermelho e magenta com caule amadeirado e vaso azul-pastel.",
+                             "pieceCount":  327,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  279.99,
+                             "stockQuantity":  22,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10369-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10369-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10342",
+                             "name":  "Lindo Buquê de Flores Rosas",
+                             "description":  "Buquê botânico com 15 hastes florais incluindo margaridas, rosas, orquídeas cymbidium, lírio-d\u0027água e flor de sabugueiro.",
+                             "pieceCount":  749,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  559.99,
+                             "stockQuantity":  14,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10342-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10342-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Creator",
+        "slug":  "lego-creator",
+        "description":  "Conjuntos criativos 3 em 1 para construir, desmontar e reinventar três modelos diferentes com as mesmas peças.",
+        "displayOrder":  7,
+        "products":  [
+                         {
+                             "sku":  "31147",
+                             "name":  "Câmera Retrô 3 em 1",
+                             "description":  "Constrói uma câmera fotográfica vintage com filme de rolo, uma filmadora clássica ou uma televisão retrô com antena.",
+                             "pieceCount":  261,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  219.99,
+                             "stockQuantity":  20,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31147-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31147-1/31147_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31147-1/31147_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31147-1/31147_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31147-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "31148",
+                             "name":  "Patins Retrô 3 em 1",
+                             "description":  "Modelo colorido que se transforma entre patins clássico de quatro rodas, mini skate retrô ou rádio boombox dos anos 80.",
+                             "pieceCount":  342,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  279.99,
+                             "stockQuantity":  17,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31148-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31148-1/31148_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31148-1/31148_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31148-1/31148_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31148-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "31150",
+                             "name":  "Animais Selvagens do Safari 3 em 1",
+                             "description":  "Permite construir uma girafa articulada com flamingo e árvore, duas gazelas ou um leão com borboleta.",
+                             "pieceCount":  780,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  549.99,
+                             "stockQuantity":  11,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31150-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31150-1/31150_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31150-1/31150_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31150-1/31150_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31150-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "31152",
+                             "name":  "Astronauta Espacial 3 em 1",
+                             "description":  "Astronauta articulável com visor dourado e jetpack destacável que se reconstrói em cão espacial ou jato Viper.",
+                             "pieceCount":  647,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  499.99,
+                             "stockQuantity":  13,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31152-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31152-1/31152_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31152-1/31152_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31152-1/31152_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31152-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "31154",
+                             "name":  "Animais da Floresta: Raposa Vermelha 3 em 1",
+                             "description":  "Raposa vermelha articulada em tronco nevado que pode ser reconstruída em coruja em galho ou esquilo com bolota.",
+                             "pieceCount":  667,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  499.99,
+                             "stockQuantity":  12,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31154-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31154-1/31154_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31154-1/31154_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31154-1/31154_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31154-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "31156",
+                             "name":  "Ukulele Tropical 3 em 1",
+                             "description":  "Ukulele em suporte de praia com cordas ajustáveis que se transforma em golfinho saltitante ou prancha de surfe.",
+                             "pieceCount":  387,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  299.99,
+                             "stockQuantity":  19,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/31156-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31156-1/31156_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31156-1/31156_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/31156-1/31156_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/31156-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Friends",
+        "slug":  "lego-friends",
+        "description":  "Histórias de amizade, arquitetura colorida, aventura e criatividade em Heartlake City.",
+        "displayOrder":  8,
+        "products":  [
+                         {
+                             "sku":  "42604",
+                             "name":  "Centro Comercial de Heartlake City",
+                             "description":  "Shopping de 3 andares com escadas rolantes funcionais, 5 lojas, praça de alimentação, restaurante de lámen e 7 personagens.",
+                             "pieceCount":  1237,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  949.99,
+                             "stockQuantity":  8,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42604-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42604-1/42604_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42604-1/42604_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42604-1/42604_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42604-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42614",
+                             "name":  "Loja de Moda Vintage",
+                             "description":  "Boutique sustentável com oficina de costura, provador, máquina de lavar e diversos trajes combináveis.",
+                             "pieceCount":  409,
+                             "recommendedAge":  "6+",
+                             "minAge":  6,
+                             "officialPrice":  399.99,
+                             "stockQuantity":  15,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42614-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42614-1/42614_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42614-1/42614_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42614-1/42614_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42614-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42626",
+                             "name":  "Acampamento de Aventura de Esportes Aquáticos",
+                             "description":  "Base ao ar livre com caiaques, prancha de surfe, parede de escalada, tirolesa e equipamentos esportivos.",
+                             "pieceCount":  628,
+                             "recommendedAge":  "7+",
+                             "minAge":  7,
+                             "officialPrice":  599.99,
+                             "stockQuantity":  11,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42626-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42626-1/42626_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42626-1/42626_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42626-1/42626_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42626-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42638",
+                             "name":  "Castelo Pousada",
+                             "description":  "Hotel em estilo castelo francês com suíte, sótão, sala de jantar e jardim acolhedor para 4 minibonecos e um cãozinho.",
+                             "pieceCount":  1311,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  1199.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42638-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42638-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42639",
+                             "name":  "Mansão Moderna da Andrea",
+                             "description":  "Mansão contemporânea de 4 andares com piscina de borda infinita, estúdio de música, garagem, elevador funcional e 11 personagens.",
+                             "pieceCount":  2275,
+                             "recommendedAge":  "14+",
+                             "minAge":  14,
+                             "officialPrice":  1699.99,
+                             "stockQuantity":  5,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42639-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42639-1/42639_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42639-1/42639_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42639-1/42639_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42639-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "42605",
+                             "name":  "Base Espacial e Foguete de Marte",
+                             "description":  "Missão científica em Marte com foguete modular, rover de exploração, cápsulas habitacionais e 3 personagens com gato espacial.",
+                             "pieceCount":  981,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  799.99,
+                             "stockQuantity":  9,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/42605-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42605-1/42605_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42605-1/42605_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/42605-1/42605_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/42605-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Marvel",
+        "slug":  "lego-marvel",
+        "description":  "Batalhas épicas, naves espaciais e edifícios icônicos com os super-heróis do Universo Marvel.",
+        "displayOrder":  9,
+        "products":  [
+                         {
+                             "sku":  "76261",
+                             "name":  "A Batalha Final do Homem-Aranha",
+                             "description":  "Diorama de 360 graus sobre a cabeça da Estátua da Liberdade com os três Homens-Aranha e vilões de Sem Volta para Casa.",
+                             "pieceCount":  900,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  849.99,
+                             "stockQuantity":  10,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76261-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76261-1/76261_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76261-1/76261_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76261-1/76261_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76261-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76269",
+                             "name":  "Torre dos Vingadores",
+                             "description":  "Arranha-céu monumental de 90 cm de altura com interiores de múltiplos filmes dos Vingadores, Quinjet e 31 figuras.",
+                             "pieceCount":  5201,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  3999.99,
+                             "stockQuantity":  3,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76269-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76269-1/76269_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76269-1/76269_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76269-1/76269_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76269-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76281",
+                             "name":  "X-Jato dos X-Men",
+                             "description":  "Jato clássico inspirado em X-Men \u002797 com dois cockpits, disparadores de pinos e minifiguras de Wolverine, Ciclope, Vampira e Magneto.",
+                             "pieceCount":  359,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  649.99,
+                             "stockQuantity":  12,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76281-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76281-1/76281_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76281-1/76281_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76281-1/76281_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76281-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76286",
+                             "name":  "Guardiões da Galáxia: A Milano",
+                             "description":  "Nave espacial detalhada dos Guardiões com 3 cabines, asas ajustáveis, suporte de exibição e 4 minifiguras mais Bebê Groot.",
+                             "pieceCount":  2090,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  1699.99,
+                             "stockQuantity":  6,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76286-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76286-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76291",
+                             "name":  "Vingadores Unidos: Era de Ultron",
+                             "description":  "Cena de ação modular da floresta de Sokovia com Hulk, Capitão América, Viúva Negra, Thor, Gavião Arqueiro e Soldados da Hidra.",
+                             "pieceCount":  613,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  899.99,
+                             "stockQuantity":  9,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76291-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76291-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76290",
+                             "name":  "Vingadores vs. Leviatã",
+                             "description":  "Confronto em Nova York com a criatura articulada Leviatã Chitauri, grande figura do Hulk, Capitão América, Viúva Negra e Loki.",
+                             "pieceCount":  347,
+                             "recommendedAge":  "7+",
+                             "minAge":  7,
+                             "officialPrice":  399.99,
+                             "stockQuantity":  14,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76290-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76290-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Disney",
+        "slug":  "lego-disney",
+        "description":  "Castelos encantados, personagens clássicos e tributos ao legado cinematográfico da Disney.",
+        "displayOrder":  10,
+        "products":  [
+                         {
+                             "sku":  "43222",
+                             "name":  "Castelo da Disney",
+                             "description":  "Edição comemorativa dos 100 anos da Disney com salão de baile, lareira giratória, espelho mágico e 8 minifiguras de casais reais.",
+                             "pieceCount":  4837,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  4699.99,
+                             "stockQuantity":  3,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43222-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43222-1/43222_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43222-1/43222_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43222-1/43222_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43222-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "43242",
+                             "name":  "A Casa da Branca de Neve e os Sete Anões",
+                             "description":  "Chalé na floresta com cozinha, quarto dos sete anões, poço dos desejos, caixão de cristal e 10 minifiguras.",
+                             "pieceCount":  2228,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2199,
+                             "stockQuantity":  5,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43242-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43242-1/43242_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43242-1/43242_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43242-1/43242_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43242-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "43243",
+                             "name":  "Simba, o Filhote do Rei Leão",
+                             "description":  "Figura articulada e charmosa do jovem Simba com cabeça giratória, pernas e cauda móveis além de folha com insetos.",
+                             "pieceCount":  222,
+                             "recommendedAge":  "6+",
+                             "minAge":  6,
+                             "officialPrice":  189.99,
+                             "stockQuantity":  20,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43243-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43243-1/43243_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43243-1/43243_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43243-1/43243_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43243-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "43247",
+                             "name":  "Jovem Simba, o Rei Leão",
+                             "description":  "Peça de exibição colecionável de grande porte celebrando os 30 anos de O Rei Leão com cabeça móvel detalhada.",
+                             "pieceCount":  1445,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1199.99,
+                             "stockQuantity":  7,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43247-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43247-1/43247_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43247-1/43247_alt2.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43247-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "43249",
+                             "name":  "Stitch",
+                             "description":  "Modelo articulado do Experimento 626 com camisa havaiana, orelhas ajustáveis, flor e casquinha de sorvete.",
+                             "pieceCount":  730,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  699.99,
+                             "stockQuantity":  14,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo oficial Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43249-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43249-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "43230",
+                             "name":  "Câmera em Tributo ao Walt Disney",
+                             "description":  "Câmera vintage de cinema com tira de filme de clássicos animados, claquete, Walt Disney, Mickey, Minnie, Bambi e Dumbo.",
+                             "pieceCount":  811,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1099.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/43230-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43230-1/43230_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43230-1/43230_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/43230-1/43230_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/43230-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Minecraft",
+        "slug":  "lego-minecraft",
+        "description":  "Biomas pixelados, criaturas hostis e construções modulares direto do universo de blocos de Minecraft.",
+        "displayOrder":  11,
+        "products":  [
+                         {
+                             "sku":  "21254",
+                             "name":  "A Casa de Praia da Tartaruga",
+                             "description":  "Abrigo costeiro em formato de tartaruga gigante com área interna equipada, praia, tartarugas e figura do Afogado.",
+                             "pieceCount":  234,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  259.99,
+                             "stockQuantity":  16,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Varejo oficial Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21254-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21254-1/21254_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21254-1/21254_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21254-1/21254_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21254-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21255",
+                             "name":  "A Emboscada no Portal do Nether",
+                             "description":  "Cenário do bioma Floresta Carmesim e Deltas de Basalto com portal funcional, Ghast lançador de discos e Hoglin.",
+                             "pieceCount":  352,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  279.99,
+                             "stockQuantity":  14,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21255-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21255-1/21255_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21255-1/21255_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21255-1/21255_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21255-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21256",
+                             "name":  "A Casa Sapo",
+                             "description":  "Casa temática em forma de sapo com teto removível, fazenda externa, barco, axolote e três variantes de sapos.",
+                             "pieceCount":  400,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  449.99,
+                             "stockQuantity":  11,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21256-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21256-1/21256_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21256-1/21256_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21256-1/21256_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21256-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21259",
+                             "name":  "A Viagem do Navio Pirata",
+                             "description":  "Barco pirata com velas, lula, camelo e minifiguras de piratas prontos para explorar ilhas do deserto.",
+                             "pieceCount":  166,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  169.99,
+                             "stockQuantity":  19,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21259-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21259-1/21259_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21259-1/21259_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21259-1/21259_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21259-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21264",
+                             "name":  "O Dragão Ender e Navio do End",
+                             "description":  "Batalha épica na dimensão do End com Dragão Ender articulado, Navio do End com asa de élitro e Enderman.",
+                             "pieceCount":  657,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  499.99,
+                             "stockQuantity":  10,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21264-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21264-1/21264_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21264-1/21264_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21264-1/21264_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21264-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21265",
+                             "name":  "A Bancada de Trabalho",
+                             "description":  "Edição comemorativa de 15 anos para adultos em forma de cubo aberto revelando 12 biomas e 8 microfiguras.",
+                             "pieceCount":  1195,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  999.99,
+                             "stockQuantity":  7,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21265-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21265-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO NINJAGO",
+        "slug":  "lego-ninjago",
+        "description":  "Dragões majestosos, mecas articulados e templos de treinamento dos mestres do Spinjitzu.",
+        "displayOrder":  12,
+        "products":  [
+                         {
+                             "sku":  "71812",
+                             "name":  "Robô Ninja Escalador do Kai",
+                             "description":  "Meca vermelho articulado com dois ganchos de escalada nas costas, katanas douradas e 4 minifiguras.",
+                             "pieceCount":  623,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  429.99,
+                             "stockQuantity":  13,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71812-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71812-1/71812_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71812-1/71812_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71812-1/71812_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71812-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "71814",
+                             "name":  "Cidade do Templo do Torneio",
+                             "description":  "Templo imponente em encosta rochosa com pagode de 4 andares, moinho giratório, dirigível, dragão e 13 minifiguras.",
+                             "pieceCount":  3489,
+                             "recommendedAge":  "14+",
+                             "minAge":  14,
+                             "officialPrice":  2299.99,
+                             "stockQuantity":  4,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71814-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71814-1/71814_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71814-1/71814_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71814-1/71814_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71814-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "71819",
+                             "name":  "Santuário do Dragão de Pedra",
+                             "description":  "Santuário sereno com dragão de pedra esculpido, cachoeira, cerejeira, biblioteca secreta e 6 minifiguras.",
+                             "pieceCount":  1212,
+                             "recommendedAge":  "13+",
+                             "minAge":  13,
+                             "officialPrice":  1049.99,
+                             "stockQuantity":  8,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71819-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71819-1/71819_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71819-1/71819_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71819-1/71819_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71819-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "71821",
+                             "name":  "Meca Dragão Titã do Cole",
+                             "description":  "Maior robô titã da linha NINJAGO com asas de dragão, espada gigante e cabine para a minifigura exclusiva do Cole.",
+                             "pieceCount":  1055,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  1099.99,
+                             "stockQuantity":  7,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71821-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71821-1/71821_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71821-1/71821_alt2.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71821-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "71822",
+                             "name":  "Dragão Matriz de Movimento",
+                             "description":  "Dragão colossal altamente articulável com grandes asas móveis, trono de sela e 6 dragões espirituais menores.",
+                             "pieceCount":  1716,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  1499.99,
+                             "stockQuantity":  6,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71822-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71822-1/71822_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71822-1/71822_alt2.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71822-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "71809",
+                             "name":  "Egalt, o Dragão Mestre",
+                             "description":  "Primeiro Dragão Mestre articulado com asas de folha metálica, árvore de cerejeira construível e 5 minifiguras.",
+                             "pieceCount":  532,
+                             "recommendedAge":  "8+",
+                             "minAge":  8,
+                             "officialPrice":  429.99,
+                             "stockQuantity":  12,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/71809-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71809-1/71809_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71809-1/71809_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/71809-1/71809_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/71809-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Speed Champions",
+        "slug":  "lego-speed-champions",
+        "description":  "Carros de corrida e supermáquinas licenciadas com fidelidade aerodinâmica para pistas e prateleiras.",
+        "displayOrder":  13,
+        "products":  [
+                         {
+                             "sku":  "76919",
+                             "name":  "Carro de Corrida McLaren Fórmula 1 (2023)",
+                             "description":  "Monoposto comemorativo de F1 em papaia e antracite com halo, pneus largos impressos e piloto McLaren.",
+                             "pieceCount":  245,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  249.99,
+                             "stockQuantity":  20,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76919-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76919-1/76919_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76919-1/76919_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76919-1/76919_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76919-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76920",
+                             "name":  "Carro Esportivo Ford Mustang Dark Horse",
+                             "description":  "Cupê musculoso em azul metálico com asa traseira agressiva, grade dianteira detalhada e piloto com moletom Dark Horse.",
+                             "pieceCount":  344,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  249.99,
+                             "stockQuantity":  18,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76920-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76920-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76921",
+                             "name":  "Carro de Corrida Audi S1 e-tron quattro",
+                             "description":  "Bólido elétrico de drift inspirado no Audi Sport quattro S1 de 1985 com aerofólio traseiro proeminente.",
+                             "pieceCount":  274,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  249.99,
+                             "stockQuantity":  17,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Loja Oficial LEGO Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76921-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76921-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76922",
+                             "name":  "BMW M4 GT3 \u0026 BMW M Hybrid V8",
+                             "description":  "Pacote duplo de endurance com dois carros oficiais da BMW M Motorsport e dois pilotos de competição.",
+                             "pieceCount":  676,
+                             "recommendedAge":  "9+",
+                             "minAge":  9,
+                             "officialPrice":  429.99,
+                             "stockQuantity":  12,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Varejo oficial Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76922-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76922-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76923",
+                             "name":  "Supercarro Lamborghini Lambo V12 Vision GT",
+                             "description":  "Protótipo futurista de Gran Turismo com cabine central estilo jato, lanternas em Y e linhas geométricas arrojadas.",
+                             "pieceCount":  230,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  259,
+                             "stockQuantity":  16,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76923-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76923-1/76923_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76923-1/76923_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76923-1/76923_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76923-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "76924",
+                             "name":  "Mercedes-AMG G 63 \u0026 Mercedes-AMG SL 63",
+                             "description":  "Pacote duplo reunindo o utilitário esportivo G 63 preto e o roadster conversível SL 63 amarelo.",
+                             "pieceCount":  808,
+                             "recommendedAge":  "10+",
+                             "minAge":  10,
+                             "officialPrice":  429,
+                             "stockQuantity":  10,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/76924-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76924-1/76924_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76924-1/76924_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/76924-1/76924_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/76924-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Architecture",
+        "slug":  "lego-architecture",
+        "description":  "Monumentos mundiais e skylines históricos recriados com sofisticação arquitetônica.",
+        "displayOrder":  14,
+        "products":  [
+                         {
+                             "sku":  "21058",
+                             "name":  "Grande Pirâmide de Gizé",
+                             "description":  "Seção transversal da Grande Pirâmide revelando câmaras internas, Rio Nilo, barcos felucca e pequenas pirâmides.",
+                             "pieceCount":  1476,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1899.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21058-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21058-1/21058_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21058-1/21058_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21058-1/21058_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21058-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21060",
+                             "name":  "Castelo Himeji",
+                             "description":  "Recriação serena do maior castelo do Japão com torres brancas, passarelas, muralhas assimétricas e cerejeiras em flor.",
+                             "pieceCount":  2125,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2099.99,
+                             "stockQuantity":  5,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21060-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21060-1/21060_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21060-1/21060_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21060-1/21060_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21060-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21061",
+                             "name":  "Notre-Dame de Paris",
+                             "description":  "Evolução arquitetônica histórica da catedral parisiense com teto removível, rosáceas, torres sineiras e pináculo central.",
+                             "pieceCount":  4383,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  2599.99,
+                             "stockQuantity":  4,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21061-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21061-1/21061_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21061-1/21061_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21061-1/21061_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21061-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21044",
+                             "name":  "Paris Skyline",
+                             "description":  "Horizonte arquitetônico de Paris reunindo Arco do Triunfo, Champs-Élysées, Torre Montparnasse, Grand Palais, Louvre e Torre Eiffel.",
+                             "pieceCount":  649,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  649.99,
+                             "stockQuantity":  9,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21044-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21044-1/21044_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21044-1/21044_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21044-1/21044_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21044-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21034",
+                             "name":  "Londres (London Skyline)",
+                             "description":  "Paisagem londrina com Galeria Nacional, Coluna de Nelson, London Eye, Big Ben e Tower Bridge sobre o Rio Tâmisa.",
+                             "pieceCount":  468,
+                             "recommendedAge":  "12+",
+                             "minAge":  12,
+                             "officialPrice":  499.99,
+                             "stockQuantity":  8,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21034-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21034-1/21034_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21034-1/21034_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21034-1/21034_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21034-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21042",
+                             "name":  "Estátua da Liberdade",
+                             "description":  "Monumento de Nova York combinando pedestal ricamente trabalhado com o manto drapeado e tocha dourada em verde-areia.",
+                             "pieceCount":  1685,
+                             "recommendedAge":  "16+",
+                             "minAge":  16,
+                             "officialPrice":  1149.99,
+                             "stockQuantity":  7,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21042-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21042-1/21042_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21042-1/21042_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21042-1/21042_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21042-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO Ideas",
+        "slug":  "lego-ideas",
+        "description":  "Projetos originais criados por fãs da comunidade LEGO ao redor do mundo e transformados em sets oficiais.",
+        "displayOrder":  15,
+        "products":  [
+                         {
+                             "sku":  "21345",
+                             "name":  "Câmera Polaroid OneStep SX-70",
+                             "description":  "Réplica em tamanho real da câmera instantânea clássica com visor, botão disparador funcional e pacote de filmes Time-Zero.",
+                             "pieceCount":  516,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  699.99,
+                             "stockQuantity":  12,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21345-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21345-1/21345_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21345-1/21345_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21345-1/21345_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21345-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21348",
+                             "name":  "Dungeons \u0026 Dragons: O Conto do Dragão Vermelho",
+                             "description":  "Cenário épico de RPG criado para os 50 anos de D\u0026D com taverna, masmorra, torre em ruínas e o dragão Cinderhowl.",
+                             "pieceCount":  3745,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  3059.99,
+                             "stockQuantity":  4,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Varejo especializado Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21348-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21348-1/21348_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21348-1/21348_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21348-1/21348_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21348-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21349",
+                             "name":  "Gato de Smoking (Tuxedo Cat)",
+                             "description":  "Escultura realista em preto e branco de um gato sentado com olhos intercambiáveis (azuis ou amarelos) e poses ajustáveis.",
+                             "pieceCount":  1710,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  999.99,
+                             "stockQuantity":  9,
+                             "featured":  true,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21349-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21349-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21350",
+                             "name":  "Tubarão (Jaws)",
+                             "description":  "Diorama clássico com o barco Orca detalhado, o grande tubarão branco saindo das ondas e minifiguras de Brody, Hooper e Quint.",
+                             "pieceCount":  1497,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1299.99,
+                             "stockQuantity":  6,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21350-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21350-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21343",
+                             "name":  "Vila Viking",
+                             "description":  "Três seções conectáveis de aldeia nórdica com forja de ferreiro, salão principal do chefe, torre de vigia e 4 minifiguras.",
+                             "pieceCount":  2103,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1299.97,
+                             "stockQuantity":  7,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Varejo oficial Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "VERIFIED",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21343-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21343-1/21343_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21343-1/21343_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/21343-1/21343_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21343-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "21341",
+                             "name":  "Disney Abracadabra: O Chalé das Irmãs Sanderson",
+                             "description":  "Casa museu das bruxas com roda d\u0027água giratória, bloco luminoso para o caldeirão, livro de feitiços e 6 minifiguras.",
+                             "pieceCount":  2316,
+                             "recommendedAge":  "18+",
+                             "minAge":  18,
+                             "officialPrice":  1899.99,
+                             "stockQuantity":  3,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/21341-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/21341-1.jpg"
+                                        ]
+                         }
+                     ]
+    },
+    {
+        "name":  "LEGO DUPLO",
+        "slug":  "lego-duplo",
+        "description":  "Peças maiores, seguras e educativas projetadas especialmente para o desenvolvimento infantil a partir de 18 meses.",
+        "displayOrder":  16,
+        "products":  [
+                         {
+                             "sku":  "10987",
+                             "name":  "Caminhão de Reciclagem",
+                             "description":  "Caminhão basculante fácil de montar com 3 lixeiras coloridas de coleta seletiva, trabalhador urbano e cachorrinho.",
+                             "pieceCount":  15,
+                             "recommendedAge":  "2+",
+                             "minAge":  2,
+                             "officialPrice":  199.99,
+                             "stockQuantity":  20,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10987-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10987-1/10987_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10987-1/10987_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10987-1/10987_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10987-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10993",
+                             "name":  "A Casa da Árvore 3 em 1",
+                             "description":  "Conjunto educativo reconstruível em três configurações diferentes de lazer na natureza com 5 figuras e animais.",
+                             "pieceCount":  126,
+                             "recommendedAge":  "3+",
+                             "minAge":  3,
+                             "officialPrice":  899.99,
+                             "stockQuantity":  9,
+                             "featured":  false,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10993-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10993-1/10993_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10993-1/10993_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10993-1/10993_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10993-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10415",
+                             "name":  "Minhas Primeiras Grandes Sensações e Emoções",
+                             "description":  "Brinquedo de aprendizagem socioemocional com 4 personagens de expressões faciais intercambiáveis e cabelos coloridos.",
+                             "pieceCount":  23,
+                             "recommendedAge":  "1,5+",
+                             "minAge":  2,
+                             "officialPrice":  229.99,
+                             "stockQuantity":  18,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10415-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10415-1/10415_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10415-1/10415_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10415-1/10415_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10415-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10419",
+                             "name":  "Cuidando das Abelhas e das Colmeias",
+                             "description":  "Conjunto sobre natureza e sustentabilidade com 2 abelhas, colmeia, flores com hastes ajustáveis e caminhonete.",
+                             "pieceCount":  22,
+                             "recommendedAge":  "2+",
+                             "minAge":  2,
+                             "officialPrice":  199.99,
+                             "stockQuantity":  17,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10419-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10419-1/10419_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10419-1/10419_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10419-1/10419_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10419-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10427",
+                             "name":  "Trem de Aventura Interativo",
+                             "description":  "Trem motorizado com luzes, sons, 3 blocos de ação e integração com aplicativo interativo para pequenos maquinistas.",
+                             "pieceCount":  57,
+                             "recommendedAge":  "2+",
+                             "minAge":  2,
+                             "officialPrice":  699.99,
+                             "stockQuantity":  8,
+                             "featured":  false,
+                             "newRelease":  true,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10427-1.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10427-1.jpg"
+                                        ]
+                         },
+                         {
+                             "sku":  "10975",
+                             "name":  "Animais Selvagens do Mundo",
+                             "description":  "Volta ao mundo com 22 animais de todos os 7 continentes, tapete de jogo em mapa-múndi e peça sonora ambiental.",
+                             "pieceCount":  142,
+                             "recommendedAge":  "2+",
+                             "minAge":  2,
+                             "officialPrice":  1099.99,
+                             "stockQuantity":  6,
+                             "featured":  true,
+                             "newRelease":  false,
+                             "sourceReference":  "Pesquisa varejo Brasil / Brickset",
+                             "sourceCheckedAt":  "2026-11-26",
+                             "dataStatus":  "PENDING_VALIDATION",
+                             "images":  [
+                                            "https://images.brickset.com/sets/images/10975-1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10975-1/10975_alt1.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10975-1/10975_alt2.jpg",
+                                            "https://images.brickset.com/sets/AdditionalImages/10975-1/10975_alt3.jpg",
+                                            "https://cdn.rebrickable.com/media/sets/10975-1.jpg"
+                                        ]
+                         }
+                     ]
+    }
+]

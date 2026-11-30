@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Entrar')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 480px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Entrar na Best Bricks</h1>
+            <p style="color: var(--bb-gray-500);">Acesse seus pedidos, endereços e finalize suas compras.</p>
+
+            <div th:if="${param.erro}" class="alert alert-error">E-mail ou senha inválidos.</div>
+            <div th:if="${param.logout}" class="alert alert-info">Você saiu da sua conta com segurança.</div>
+
+            <form th:action="@{/entrar}" method="post">
+                <div class="filter-group">
+                    <label for="email">E-mail</label>
+                    <input id="email" type="email" name="email" class="form-control" required autofocus>
+                </div>
+                <div class="filter-group">
+                    <label for="password">Senha</label>
+                    <input id="password" type="password" name="password" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+            </form>
+
+            <p style="margin-top: 18px; text-align:center; font-size: 0.92rem;">
+                Ainda não tem conta? <a th:href="@{/cadastro}" style="color: var(--bb-red); font-weight:700;">Criar cadastro</a>
+            </p>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

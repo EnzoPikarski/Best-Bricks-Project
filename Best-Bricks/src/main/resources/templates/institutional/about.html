@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Sobre a Best Bricks')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 880px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Sobre a Best Bricks</h1>
+            <p>
+                A <strong>Best Bricks</strong> é uma loja virtual especializada em conjuntos LEGO originais, criada com foco em curadoria
+                de lançamentos e clássicos, navegação prática por linhas temáticas e experiência completa do catálogo à entrega.
+            </p>
+            <h3>Compromisso com a melhor experiência</h3>
+            <p>
+                Trabalhamos com seleção criteriosa de conjuntos, preços competitivos atualizados diretamente em nosso catálogo,
+                disponibilidade em tempo real e acompanhamento completo dos pedidos até a entrega.
+            </p>
+            <h3>Transparência e independência</h3>
+            <p>
+                A Best Bricks é uma loja independente de e-commerce e <strong>não afirma ser revendedora oficial autorizada</strong>
+                nem possuir vínculo societário ou comercial direto com o Grupo LEGO. As marcas registradas pertencem aos seus respectivos titulares
+                e são citadas exclusivamente para identificação dos produtos.
+            </p>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

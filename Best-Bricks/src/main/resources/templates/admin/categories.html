@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Admin — Linhas LEGO')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <h1 style="margin-top:0;">Linhas / Categorias LEGO</h1>
+        <div th:replace="~{admin/dashboard :: adminNav('categories')}"></div>
+
+        <div class="two-col-layout">
+            <div class="card" style="overflow-x:auto;">
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>Ordem</th>
+                        <th>Linha</th>
+                        <th>Slug</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="c : ${categories}">
+                        <td th:text="${c.displayOrder}"></td>
+                        <td><strong th:text="${c.name}"></strong></td>
+                        <td th:text="${c.slug}"></td>
+                        <td th:text="${c.active ? 'Ativa' : 'Inativa'}"></td>
+                        <td>
+                            <div style="display:flex; gap:6px;">
+                                <a th:href="@{/admin/categorias/{id}/editar(id=${c.id})}" class="btn btn-dark btn-sm">Editar</a>
+                                <form th:action="@{/admin/categorias/{id}/excluir(id=${c.id})}" method="post"
+                                      onsubmit="return confirm('Confirma excluir esta linha?');">
+                                    <button type="submit" class="btn btn-outline btn-sm" style="color: var(--bb-red);">Excluir</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <form th:action="@{/admin/categorias/salvar}" method="post" th:object="${categoryForm}" class="card">
+                <h3 style="margin-top:0;" th:text="${categoryForm.id != null ? 'Editar Linha' : 'Nova Linha LEGO'}">Nova Linha</h3>
+                <input type="hidden" th:field="*{id}">
+                <div class="filter-group">
+                    <label>Nome</label>
+                    <input type="text" class="form-control" th:field="*{name}" required>
+                </div>
+                <div class="filter-group">
+                    <label>Slug (opcional)</label>
+                    <input type="text" class="form-control" th:field="*{slug}">
+                </div>
+                <div class="filter-group">
+                    <label>Descrição</label>
+                    <textarea rows="3" class="form-control" th:field="*{description}"></textarea>
+                </div>
+                <div class="filter-group">
+                    <label>Ordem de exibição</label>
+                    <input type="number" class="form-control" th:field="*{displayOrder}">
+                </div>
+                <div class="filter-group">
+                    <label><input type="checkbox" th:field="*{active}"> Linha ativa</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Salvar Linha</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

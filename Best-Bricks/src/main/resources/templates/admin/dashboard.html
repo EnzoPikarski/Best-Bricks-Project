@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Painel Administrativo')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<div th:replace="~{fragments/layout :: alerts}"></div>
+
+<main class="section">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <h1 style="margin:0;">Painel Administrativo</h1>
+                <p class="section-subtitle">Indicadores da loja e gestão de catálogo, estoque, linhas, pedidos e clientes.</p>
+            </div>
+        </div>
+
+        <nav th:fragment="adminNav(activeTab)" class="admin-nav">
+            <a th:href="@{/admin}" class="btn btn-sm" th:classappend="${activeTab == null || activeTab == 'dashboard' ? ' btn-dark' : ' btn-outline'}">Indicadores</a>
+            <a th:href="@{/admin/produtos}" class="btn btn-sm" th:classappend="${activeTab == 'products' ? ' btn-dark' : ' btn-outline'}">Produtos e Estoque</a>
+            <a th:href="@{/admin/categorias}" class="btn btn-sm" th:classappend="${activeTab == 'categories' ? ' btn-dark' : ' btn-outline'}">Linhas LEGO</a>
+            <a th:href="@{/admin/pedidos}" class="btn btn-sm" th:classappend="${activeTab == 'orders' ? ' btn-dark' : ' btn-outline'}">Pedidos</a>
+            <a th:href="@{/admin/clientes}" class="btn btn-sm" th:classappend="${activeTab == 'customers' ? ' btn-dark' : ' btn-outline'}">Clientes</a>
+            <a th:href="@{/admin/mensagens}" class="btn btn-sm" th:classappend="${activeTab == 'messages' ? ' btn-dark' : ' btn-outline'}">Mensagens de Contato</a>
+        </nav>
+
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <span>Produtos Catalogados</span>
+                <strong th:text="${totalProducts}">0</strong>
+            </div>
+            <div class="kpi-card">
+                <span>Linhas LEGO</span>
+                <strong th:text="${totalCategories}">0</strong>
+            </div>
+            <div class="kpi-card">
+                <span>Pedidos Registrados</span>
+                <strong th:text="${totalOrders}">0</strong>
+            </div>
+            <div class="kpi-card">
+                <span>Total em Pedidos</span>
+                <strong th:text="'R$ ' + ${#numbers.formatDecimal(totalRevenue, 1, 'POINT', 2, 'COMMA')}">R$ 0,00</strong>
+            </div>
+        </div>
+
+        <div class="two-col-layout">
+            <section class="card">
+                <h2 style="margin-top:0;">Pedidos Recentes</h2>
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>Pedido</th>
+                        <th>Cliente</th>
+                        <th>Status</th>
+                        <th>Total</th>
+                        <th></th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="ord : ${recentOrders}">
+                        <td th:text="${ord.orderNumber}"></td>
+                        <td th:text="${ord.customer.fullName}"></td>
+                        <td th:text="${ord.status.label}"></td>
+                        <td th:text="'R$ ' + ${#numbers.formatDecimal(ord.totalAmount, 1, 'POINT', 2, 'COMMA')}"></td>
+                        <td><a th:href="@{/admin/pedidos/{id}(id=${ord.id})}" class="btn btn-outline btn-sm">Abrir</a></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card">
+                <h2 style="margin-top:0;">Estoque Baixo (≤ 5 un.)</h2>
+                <p style="color: var(--bb-gray-500); font-size:0.9rem;" th:text="${lowStockCount} + ' produto(s) com estoque baixo.'"></p>
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th>SKU</th>
+                        <th>Produto</th>
+                        <th>Qtd</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="p : ${lowStockProducts}">
+                        <td th:text="${p.sku}"></td>
+                        <td th:text="${p.name}"></td>
+                        <td th:text="${p.stockQuantity}"></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

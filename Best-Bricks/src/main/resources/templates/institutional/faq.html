@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Dúvidas Frequentes')}"></head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+
+<main class="section">
+    <div class="container" style="max-width: 880px;">
+        <div class="card">
+            <h1 style="margin-top:0;">Dúvidas Frequentes (FAQ)</h1>
+            <h3>1. Os preços exibidos já são os valores finais?</h3>
+            <p>Sim. Os valores apresentados nas páginas dos produtos, no carrinho e no checkout já refletem o preço final praticado pela Best Bricks.</p>
+
+            <h3>2. Quais são as formas de pagamento aceitas?</h3>
+            <p>Você pode finalizar sua compra via PIX, com geração imediata de QR Code e código Copia e Cola, ou por Cartão de Crédito com parcelamento em até 12x.</p>
+
+            <h3>3. Meus pedidos ficam salvos caso o preço de algum conjunto mude no futuro?</h3>
+            <p>Sim. Cada item do pedido mantém seu registro histórico completo com nome, código do conjunto, quantidade e valor unitário confirmado no momento da compra.</p>
+
+            <h3>4. A Best Bricks é uma loja oficial LEGO?</h3>
+            <p>Não. A Best Bricks é uma loja virtual independente e não possui vínculo oficial ou credenciamento de revendedor autorizado LEGO.</p>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>
